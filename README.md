@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0189-rotate-array) |
 ## Dynamic Programming
 |  |
@@ -90,4 +91,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0056-merge-intervals) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
