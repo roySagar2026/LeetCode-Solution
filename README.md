@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0189-rotate-array) |
+| [1399-count-largest-group](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1399-count-largest-group) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0560-subarray-sum-equals-k](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
+| [1399-count-largest-group](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1399-count-largest-group) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -102,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1598-crawler-log-folder](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1598-crawler-log-folder) |
+## Counting
+|  |
+| ------- |
+| [1399-count-largest-group](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1399-count-largest-group) |
 <!---LeetCode Topics End-->
