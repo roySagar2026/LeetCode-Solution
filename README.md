@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0258-add-digits) |
 | [1399-count-largest-group](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1399-count-largest-group) |
 ## Dynamic Programming
 |  |
@@ -108,4 +109,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1399-count-largest-group](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1399-count-largest-group) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
