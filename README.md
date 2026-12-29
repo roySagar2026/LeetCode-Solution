@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [1598-crawler-log-folder](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1598-crawler-log-folder) |
+| [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/roySagar2026/LeetCode-Solution/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 ## Two Pointers
 |  |
 | ------- |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0258-add-digits) |
 | [1399-count-largest-group](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1399-count-largest-group) |
+| [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/roySagar2026/LeetCode-Solution/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0045-jump-game-ii) |
+| [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/roySagar2026/LeetCode-Solution/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -51,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0560-subarray-sum-equals-k](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [1399-count-largest-group](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1399-count-largest-group) |
+| [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/roySagar2026/LeetCode-Solution/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 ## Prefix Sum
 |  |
 | ------- |
