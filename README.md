@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0189-rotate-array) |
+| [0567-permutation-in-string](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0567-permutation-in-string) |
 ## Math
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0560-subarray-sum-equals-k](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0567-permutation-in-string) |
 | [1399-count-largest-group](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1399-count-largest-group) |
 | [2598-smallest-missing-non-negative-integer-after-operations](https://github.com/roySagar2026/LeetCode-Solution/tree/master/2598-smallest-missing-non-negative-integer-after-operations) |
 ## Prefix Sum
@@ -91,11 +93,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0567-permutation-in-string) |
 | [1598-crawler-log-folder](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1598-crawler-log-folder) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
 | ------- |
