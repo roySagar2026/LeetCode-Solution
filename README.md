@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0189-rotate-array) |
+| [0239-sliding-window-maximum](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0239-sliding-window-maximum) |
 | [0493-reverse-pairs](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [1598-crawler-log-folder](https://github.com/roySagar2026/LeetCode-Solution/tree/master/1598-crawler-log-folder) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0239-sliding-window-maximum](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
@@ -134,4 +136,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0048-rotate-image) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/roySagar2026/LeetCode-Solution/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
